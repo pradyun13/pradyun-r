@@ -30,5 +30,5 @@ CI/CD automation, networking and cloud security.
 
 ## Connect With Me
 
-LinkedIn: [Your LinkedIn Profile]
+LinkedIn: https://www.linkedin.com/in/pradyun-r/
 Email: pradyun.in@gmail.com
