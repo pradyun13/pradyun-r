@@ -1,4 +1,4 @@
-# Hi, I'm Pradyun R 👋
+# Hi, I'm Pradyun R 
 
 ### AWS Cloud | DevOps | Infrastructure Engineering
 
