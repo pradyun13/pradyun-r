@@ -27,6 +27,9 @@ CI/CD automation, networking and cloud security.
 - AWS Security
 - Infrastructure Automation
 - Monitoring and Observability
+- Docker
+- Ansible
+- Prometheus 
 
 ## Connect With Me
 
